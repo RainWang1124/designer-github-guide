@@ -28,7 +28,7 @@
 
 收录自 [The Encyclopedia of Human-Computer Interaction, 2nd Ed.](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed)，共 49 个章节的中文翻译，涵盖交互设计、用户体验、研究方法、理论框架等核心领域。
 
-→ [查看完整目录](HCI百科/📚%20HCI百科%20-%20目录索引.md)
+→ [查看完整目录](HCI百科/README.md)
 
 ## 为什么要做这件事
 
