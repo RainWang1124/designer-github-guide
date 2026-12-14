@@ -5,7 +5,7 @@
 > For students in industrial design, information-interaction track.  
 > A research assignment for one course: learn to read an existing design system, rather than building a component library from nothing.
 
-Which systems to read closely, and what each one teaches, is the next section. The short list of repositories and tools is in [Repositories worth keeping · Design systems](../resources/recommended-repositories.md).
+Which systems to read closely, and what each one teaches, is the next section. The short list of repositories and tools is in [Repositories worth keeping · Design systems](../resources/recommended-repositories.md). To see how a system gets built, use Figma's course [Introduction to Design Systems](06-figma-introduction-to-design-systems.md). The example is Habitz.
 
 ## Public cases
 

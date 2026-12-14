@@ -19,6 +19,7 @@ This guide starts from what designers actually need. It answers one question: **
 - [A beginner field guide: Grok Build and AI coding clients](docs/04-grok-build-and-ai-clients.md) — from opening a project to putting it online, without typing commands
 - [Repositories worth keeping](resources/recommended-repositories.md) — icons, type, design systems, tools
 - [Design system research](docs/05-design-system-research.md) — how to read a system, and a report structure you can reuse
+- [Figma: Introduction to Design Systems](docs/06-figma-introduction-to-design-systems.md) — the official course map: principles, foundations, a Figma library, documentation, and tokens
 - [Notes](notes/) — a running record of practice
 - [HCI Encyclopedia](hci/README.md) — Chinese translations of 49 chapters; the English text stays with the original book
 - [2026 class project wall](https://pemiamos.github.io/designer-github-guide/showcase2026/) — this year's work. The page has a language switch. Submission: [student guide](showcase2026/student-guide.md). Setup and review: [teacher guide](showcase2026/teacher-guide.md)

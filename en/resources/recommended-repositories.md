@@ -24,7 +24,7 @@ This list only includes projects **actually used or examined closely.** It is no
 
 ## Design systems
 
-How to take a system apart: [Design system research](../docs/05-design-system-research.md).
+How to take a system apart: [Design system research](../docs/05-design-system-research.md). How to build one from nothing: Figma's course [Introduction to Design Systems](../docs/06-figma-introduction-to-design-systems.md).
 
 When you are looking for a subject, open [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) first. It marks each system on four points: Components (usable components), Voice & Tone (a written voice), Designers Kit (Figma or Sketch), Source Code (the code is public). Prefer systems with at least three. The index is wide, and many entries have stopped. Use it to locate one, then come back to the short list for a close reading.
 
