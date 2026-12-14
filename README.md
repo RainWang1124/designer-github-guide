@@ -1,3 +1,5 @@
+> [English](en/README.md) · 中文
+
 # 设计师的 GitHub 指南
 
 > 一份由设计师写给设计师的 GitHub 入门与进阶指南。  

@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 32. 三维用户界面 (3D User Interfaces)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

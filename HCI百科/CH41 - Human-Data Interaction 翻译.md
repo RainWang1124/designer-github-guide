@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 41. 人-数据交互 (Human-Data Interaction)
 
 **来源**：*The Encyclopedia of Human-Computer Interaction*, 2nd Ed.

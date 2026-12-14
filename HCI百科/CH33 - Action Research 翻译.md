@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 33. 行动研究（Action Research）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

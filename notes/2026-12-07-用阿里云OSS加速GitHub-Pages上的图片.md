@@ -1,3 +1,5 @@
+> [English](../en/notes/2026-12-07-aliyun-oss-for-github-pages-images.md) · 中文
+
 # 用阿里云 OSS 加速 GitHub Pages 上的图片
 
 网页继续放在 GitHub Pages。只把图片复制到华东 1（杭州）的一个公共读桶，让国内打开时图片走阿里云，不再向 `github.io` 要图。

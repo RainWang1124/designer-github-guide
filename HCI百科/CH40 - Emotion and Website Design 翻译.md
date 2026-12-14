@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 40. 情感与网站设计（Emotion and website design）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

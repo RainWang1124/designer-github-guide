@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 2. 人机交互 - 简要介绍
 
 **来源**：*The Encyclopedia of Human-Computer Interaction, 2nd Ed.*

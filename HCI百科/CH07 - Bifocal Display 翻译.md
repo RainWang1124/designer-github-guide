@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 7. 双焦显示（Bifocal Display）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

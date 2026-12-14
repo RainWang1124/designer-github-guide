@@ -30,6 +30,28 @@ body {
 
 .bar { margin-bottom: 8px; }
 
+.tools {
+  position: absolute;
+  top: var(--header-pad);
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lang {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.lang:hover { color: var(--ink); }
+
 .eyebrow {
   margin: 0;
   color: var(--muted);
@@ -39,9 +61,7 @@ body {
 }
 
 .repo {
-  position: absolute;
-  top: var(--header-pad);
-  right: 0;
+  position: static;
   color: var(--muted);
   font-size: 13px;
   line-height: 20px;
@@ -124,7 +144,7 @@ figure img {
 }
 
 .broken::after {
-  content: "这张图没有加载出来";
+  content: attr(data-broken);
   position: absolute;
   inset: 0;
   display: grid;
@@ -185,6 +205,11 @@ h2 {
 
 @media (max-width: 640px) {
   .top { --header-pad: 32px; }
+  .tools {
+    position: static;
+    margin: 10px 0 0;
+    justify-content: flex-start;
+  }
   .wall { grid-template-columns: 1fr; }
   .desc { min-height: 0; }
 }

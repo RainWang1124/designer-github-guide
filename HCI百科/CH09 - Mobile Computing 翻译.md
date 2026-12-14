@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 9. 移动计算（Mobile Computing）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

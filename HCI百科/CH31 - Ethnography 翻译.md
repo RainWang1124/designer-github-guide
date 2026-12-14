@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 31. 民族志（Ethnography）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

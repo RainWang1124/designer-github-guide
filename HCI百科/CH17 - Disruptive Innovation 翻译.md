@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 17. 颠覆性创新 (Disruptive Innovation)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

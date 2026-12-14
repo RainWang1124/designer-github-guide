@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 11. 交互哲学 (Philosophy of Interaction)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

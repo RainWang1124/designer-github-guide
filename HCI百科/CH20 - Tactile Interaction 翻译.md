@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 20. 触觉交互（Tactile Interaction）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

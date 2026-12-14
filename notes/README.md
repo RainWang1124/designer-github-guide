@@ -1,3 +1,5 @@
+> [English](../en/notes/README.md) · 中文
+
 ![](思想弧线.png)# 学习笔记
 
 这个文件夹记录实际使用 GitHub 过程中的观察、思考与踩过的坑。

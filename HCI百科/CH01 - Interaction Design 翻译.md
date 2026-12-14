@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 1. 交互设计简介 (Interaction Design - brief intro)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

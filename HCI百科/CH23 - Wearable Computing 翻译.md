@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 23. 可穿戴计算（Wearable Computing）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

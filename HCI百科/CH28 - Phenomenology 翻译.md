@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 28. 现象学（Phenomenology）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 53. 服务设计 (Service Design)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

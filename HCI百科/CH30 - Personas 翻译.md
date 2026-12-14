@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 30. 用户角色 (Personas)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

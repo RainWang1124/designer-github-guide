@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 5. 视觉表示（Visual Representation）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

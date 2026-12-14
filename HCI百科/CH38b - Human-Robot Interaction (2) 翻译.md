@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 38. 人机交互（Human-Robot Interaction, HRI）（2）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

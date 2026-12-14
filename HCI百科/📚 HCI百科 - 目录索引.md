@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文
+
 # 🧠 HCI 百科全书 - 目录索引
 
 **The Encyclopedia of Human-Computer Interaction, 2nd Ed.**

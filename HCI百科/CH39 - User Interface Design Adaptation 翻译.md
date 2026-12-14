@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 39. 用户界面设计适配（User Interface Design Adaptation）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

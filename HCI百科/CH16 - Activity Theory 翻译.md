@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md) · 中文译文
+
 # 16. 活动理论 (Activity Theory)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

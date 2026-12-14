@@ -1,3 +1,5 @@
+> [English](../en/docs/04-grok-build-and-ai-clients.md) · 中文
+
 # 零基础实战手册：Grok Build 与 AI 编程客户端
 
 > 写给完全不懂代码、正在用 AI 编程客户端做项目在线部署、信息可视化与插画设计的人。  
