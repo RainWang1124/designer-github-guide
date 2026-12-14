@@ -21,30 +21,29 @@ body {
 }
 
 .top {
+  --header-pad: 48px;
   width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 48px 0 28px;
+  padding: var(--header-pad) 0 28px;
 }
 
-.bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px 20px;
-  margin-bottom: 8px;
-}
+.bar { margin-bottom: 8px; }
 
 .eyebrow {
   margin: 0;
   color: var(--muted);
   font-size: 13px;
+  line-height: 20px;
   letter-spacing: 0.08em;
 }
 
 .repo {
-  margin-left: auto;
+  position: absolute;
+  top: var(--header-pad);
+  right: 20px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
+  line-height: 20px;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -183,8 +182,7 @@ h2 {
 }
 
 @media (max-width: 640px) {
-  .top { padding-top: 32px; }
-  .bar { flex-wrap: wrap; }
+  .top { --header-pad: 32px; }
   .wall { grid-template-columns: 1fr; }
   .desc { min-height: 0; }
 }
