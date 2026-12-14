@@ -289,10 +289,10 @@
   {
     "login": "woaichixiangcaiOvO",
     "author": "Wang haoxuan",
-    "name": "钱塘滨和花园小程序",
-    "description": "居民可以在微信里报修、查看社区通知和发起邻里互助，物业和维修人员也能在同一小程序里跟进处理进度。",
+    "name": "钱塘滨和花园 · 社区服务",
+    "description": "一个连接住户、物业和维修人员的社区服务 Web App，支持报修派单、维修确认、邻里互助和活动报名。",
     "github": "https://github.com/woaichixiangcaiOvO/binhe-garden-miniprogram",
-    "demo": "",
+    "demo": "https://ovobudaluhu-binhe-garden-web.ms.show/",
     "images": [
       "images/woaichixiangcaiOvO-01.jpg",
       "images/woaichixiangcaiOvO-02.jpg",
