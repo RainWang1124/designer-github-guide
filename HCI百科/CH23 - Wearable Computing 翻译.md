@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch23) · 中文译文
 
 # 23. 可穿戴计算（Wearable Computing）
 

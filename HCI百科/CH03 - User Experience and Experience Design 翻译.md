@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch03) · 中文译文
 
 # 3. 用户体验与体验设计 (User Experience and Experience Design)
 

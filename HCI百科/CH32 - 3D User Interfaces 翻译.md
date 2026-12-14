@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch32) · 中文译文
 
 # 32. 三维用户界面 (3D User Interfaces)
 

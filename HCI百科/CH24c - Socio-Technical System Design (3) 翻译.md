@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch24c) · 中文译文
 
 # 24. 社会技术系统设计 (Socio-Technical System Design) (3)
 

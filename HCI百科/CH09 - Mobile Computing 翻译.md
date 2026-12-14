@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch09) · 中文译文
 
 # 9. 移动计算（Mobile Computing）
 

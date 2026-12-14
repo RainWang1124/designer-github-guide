@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch35) · 中文译文
 
 # 35. 面向人类感知的数据可视化（Data Visualization for Human Perception）
 

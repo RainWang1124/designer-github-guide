@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch16) · 中文译文
 
 # 16. 活动理论 (Activity Theory)
 

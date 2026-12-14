@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch29) · 中文译文
 
 # 29. 正式方法（Formal Methods）
 

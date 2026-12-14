@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch02) · 中文译文
 
 # 2. 人机交互 - 简要介绍
 

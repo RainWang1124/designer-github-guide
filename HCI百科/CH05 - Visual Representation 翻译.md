@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch05) · 中文译文
 
 # 5. 视觉表示（Visual Representation）
 

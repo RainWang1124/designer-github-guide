@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch27) · 中文译文
 
 # 27. 计算机支持的协同工作（Computer Supported Cooperative Work）
 

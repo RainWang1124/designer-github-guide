@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch01) · 中文译文
 
 # 1. 交互设计简介 (Interaction Design - brief intro)
 

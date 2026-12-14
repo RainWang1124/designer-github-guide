@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch30) · 中文译文
 
 # 30. 用户角色 (Personas)
 

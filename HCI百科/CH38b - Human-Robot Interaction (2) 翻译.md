@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch38b) · 中文译文
 
 # 38. 人机交互（Human-Robot Interaction, HRI）（2）
 

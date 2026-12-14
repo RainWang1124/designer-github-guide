@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch19b) · 中文译文
 
 # 19. 视觉美学 (2)
 

@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch20) · 中文译文
 
 # 20. 触觉交互（Tactile Interaction）
 

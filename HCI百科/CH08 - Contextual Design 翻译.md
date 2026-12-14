@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch08) · 中文译文
 
 # 8. 情境设计（Contextual Design）
 

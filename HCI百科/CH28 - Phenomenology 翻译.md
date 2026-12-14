@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch28) · 中文译文
 
 # 28. 现象学（Phenomenology）
 

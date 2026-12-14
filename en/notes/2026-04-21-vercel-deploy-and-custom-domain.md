@@ -1,4 +1,4 @@
-> [中文](../../notes/2026-04-21-Vercel%20自动化部署与独立域名绑定%20SOP%20(标准操作流程).md) · English
+> [中文](../../notes/2026-04-21-Vercel%20%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2%E4%B8%8E%E7%8B%AC%E7%AB%8B%E5%9F%9F%E5%90%8D%E7%BB%91%E5%AE%9A%20SOP%20%28%E6%A0%87%E5%87%86%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B%29.html) · English
 
 # Vercel: a standard path from import to automatic deploy
 

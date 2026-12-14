@@ -1,4 +1,4 @@
-> [中文](../../notes/2026-04-22-Obsidian%20Wiki%20设置教程.md) · English
+> [中文](../../notes/2026-04-22-Obsidian%20Wiki%20%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B.html) · English
 
 # 2026-04-22 · Obsidian wiki setup
 

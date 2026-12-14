@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch33) · 中文译文
 
 # 33. 行动研究（Action Research）
 

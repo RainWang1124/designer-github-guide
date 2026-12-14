@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch25) · 中文译文
 
 # 25. 符号学（Semiotics）
 

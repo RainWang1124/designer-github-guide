@@ -1,4 +1,4 @@
-> [中文](../../notes/2026-04-20-用%20Netlify%20+%20Decap%20CMS%20为设计师作品集添加可视化内容管理.md) · English
+> [中文](../../notes/2026-04-20-%E7%94%A8%20Netlify%20%2B%20Decap%20CMS%20%E4%B8%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E6%B7%BB%E5%8A%A0%E5%8F%AF%E8%A7%86%E5%8C%96%E5%86%85%E5%AE%B9%E7%AE%A1%E7%90%86.html) · English
 
 # Add a visual content manager to a designer's portfolio with Netlify + Decap CMS
 

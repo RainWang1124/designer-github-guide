@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch07) · 中文译文
 
 # 7. 双焦显示（Bifocal Display）
 

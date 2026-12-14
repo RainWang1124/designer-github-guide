@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch41) · 中文译文
 
 # 41. 人-数据交互 (Human-Data Interaction)
 

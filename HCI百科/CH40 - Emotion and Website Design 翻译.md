@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch40) · 中文译文
 
 # 40. 情感与网站设计（Emotion and website design）
 

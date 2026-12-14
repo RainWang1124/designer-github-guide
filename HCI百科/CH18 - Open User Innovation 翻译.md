@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch18) · 中文译文
 
 # 18. 开放用户创新 (Open User Innovation)
 

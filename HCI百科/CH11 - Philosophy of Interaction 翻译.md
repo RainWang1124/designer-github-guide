@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch11) · 中文译文
 
 # 11. 交互哲学 (Philosophy of Interaction)
 

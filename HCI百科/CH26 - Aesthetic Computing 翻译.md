@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch26) · 中文译文
 
 # 26. 美学计算 (Aesthetic Computing)
 

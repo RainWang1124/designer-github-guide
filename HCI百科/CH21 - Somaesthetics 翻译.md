@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch21) · 中文译文
 
 # 21. 身体美学（Somaesthetics）
 

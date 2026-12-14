@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch10) · 中文译文
 
 # 10. 最终用户开发（End-User Development）
 

@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch15b) · 中文译文
 
 # 15. 可用性评估 (2)
 

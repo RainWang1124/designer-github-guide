@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch42) · 中文译文
 
 # 42. 全民设计 (Design for All)
 

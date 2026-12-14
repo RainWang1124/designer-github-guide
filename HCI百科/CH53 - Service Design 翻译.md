@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch53) · 中文译文
 
 # 53. 服务设计 (Service Design)
 

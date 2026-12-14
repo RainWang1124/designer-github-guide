@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch12) · 中文译文
 
 # 12. 情感计算（Affective Computing）
 

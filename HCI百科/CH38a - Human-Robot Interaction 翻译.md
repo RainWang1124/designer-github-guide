@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch38a) · 中文译文
 
 # 38. 人-机器人交互 (1)
 

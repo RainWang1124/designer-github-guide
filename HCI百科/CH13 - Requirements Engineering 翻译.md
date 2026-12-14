@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch13) · 中文译文
 
 # 13. 需求工程（Requirements Engineering）
 

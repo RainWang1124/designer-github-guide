@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch43) · 中文译文
 
 # 43. 通过设计的研究 (Research through Design)
 

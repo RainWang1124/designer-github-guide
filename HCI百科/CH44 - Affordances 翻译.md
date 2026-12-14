@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch44) · 中文译文
 
 # 44. 可供性 (Affordances)
 

@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch14) · 中文译文
 
 # 14. 上下文感知计算 (Context-Aware Computing)
 

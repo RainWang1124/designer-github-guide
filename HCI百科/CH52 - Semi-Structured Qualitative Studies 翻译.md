@@ -1,4 +1,4 @@
-> [English](../en/hci/README.md) · 中文译文
+> [English](../en/hci/README.md#ch52) · 中文译文
 
 # 52. 半结构化定性研究（Semi-structured qualitative studies）
 
