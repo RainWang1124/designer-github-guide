@@ -18,6 +18,7 @@ This guide starts from what designers actually need. It answers one question: **
 - [A designer's workflow](docs/03-designer-workflow.md) — why copying an engineer's habits does not work
 - [A beginner field guide: Grok Build and AI coding clients](docs/04-grok-build-and-ai-clients.md) — from opening a project to putting it online, without typing commands
 - [Repositories worth keeping](resources/recommended-repositories.md) — icons, type, design systems, tools
+- [Motion web design](resources/motion-web-design.md) — scroll narratives, motion components, 3D on the web, split by job
 - [Design system research](docs/05-design-system-research.md) — how to read a system, and a report structure you can reuse
 - [Figma: Introduction to Design Systems](docs/06-figma-introduction-to-design-systems.md) — the official course map: principles, foundations, a Figma library, documentation, and tokens
 - [Notes](notes/) — a running record of practice

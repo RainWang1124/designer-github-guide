@@ -73,6 +73,8 @@ These three are entered through the documentation site. The right-hand column sa
 | [observablehq/plot](https://github.com/observablehq/plot) | A chart library on top of D3, easier to use |
 | [airbnb/visx](https://github.com/airbnb/visx) | Airbnb's visualization components |
 
+Scroll narratives, motion components, and 3D on the web are in [Motion web design](motion-web-design.md). That list fits portfolios and immersive case studies. It does not replace the visualization libraries above.
+
 ## How to keep a collection
 
 GitHub has Star Lists. After you sign in, open **Your stars** and make several lists. A useful split:
