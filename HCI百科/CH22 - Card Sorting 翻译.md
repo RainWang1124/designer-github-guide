@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch22) · 中文译文
+
 # 22. 卡片分类法（Card Sorting）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

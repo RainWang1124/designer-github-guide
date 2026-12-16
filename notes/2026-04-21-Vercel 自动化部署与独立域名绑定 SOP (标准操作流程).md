@@ -1,3 +1,5 @@
+> [English](../en/notes/2026-04-21-vercel-deploy-and-custom-domain.md) · 中文
+
 # Vercel 前端项目极速部署标准操作流程 (SOP)
 
 本流程涵盖从 GitHub 仓库导入到 Vercel 自动化部署的全链路操作。部署完成后，项目将自动获得一个免费的 `.vercel.app` 域名，适用于作品集展示与团队协作走查。

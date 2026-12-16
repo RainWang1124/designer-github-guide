@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch26) · 中文译文
+
 # 26. 美学计算 (Aesthetic Computing)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

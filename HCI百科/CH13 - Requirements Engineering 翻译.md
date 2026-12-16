@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch13) · 中文译文
+
 # 13. 需求工程（Requirements Engineering）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch14) · 中文译文
+
 # 14. 上下文感知计算 (Context-Aware Computing)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

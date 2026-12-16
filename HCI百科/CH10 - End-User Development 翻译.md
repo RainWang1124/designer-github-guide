@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch10) · 中文译文
+
 # 10. 最终用户开发（End-User Development）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

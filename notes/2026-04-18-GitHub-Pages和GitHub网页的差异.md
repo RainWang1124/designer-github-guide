@@ -1,3 +1,5 @@
+> [English](../en/notes/2026-04-18-github-pages-vs-the-github-website.md) · 中文
+
 # GitHub Pages 和 GitHub 网页的差异
 
 > 一次"文件夹 404"踩坑引出的系统性认知。  

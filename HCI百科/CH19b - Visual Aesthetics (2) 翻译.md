@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch19b) · 中文译文
+
 # 19. 视觉美学 (2)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

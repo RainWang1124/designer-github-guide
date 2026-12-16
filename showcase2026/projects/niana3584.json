@@ -1,13 +1,11 @@
 {
   "login": "niana3584",
   "author": "Xiao yin",
-  "name": "铺算｜门店投资测算与招商演示系统",
-  "description": "面向连锁品牌与潜在加盟商，通过实时投资测算、经营情景对比和交互式报告，帮助双方评估开店成本与经营风险。",
-  "github": "https://github.com/niana3584/pusuan-demo",
-  "demo": "https://niana3584.github.io/pusuan-demo/",
+  "name": "智眸课程演示版",
+  "description": "以虚构数据演示安防设备选型、智能配单、报价核算和方案导出，呈现从需求整理到报价交付的交互流程。",
+  "github": "https://github.com/niana3584/hkws-coursework-clean",
+  "demo": "https://zhimou-coursework-demo-niana3584.yinx2669.chatgpt.site",
   "images": [
-    "images/niana3584-01.png",
-    "images/niana3584-02.png",
-    "images/niana3584-03.png"
+    "images/niana3584-01.png"
   ]
 }

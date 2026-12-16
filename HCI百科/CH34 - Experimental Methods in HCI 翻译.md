@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch34) · 中文译文
+
 # 34. 人机交互中的实验方法（Experimental Methods in Human-Computer Interaction）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

@@ -1,3 +1,5 @@
+> [English](../en/notes/2026-04-22-obsidian-wiki-setup.md) · 中文
+
 # Obsidian Wiki 设置教程
 
 > **写给 Claude 的操作说明**

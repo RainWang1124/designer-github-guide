@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch27) · 中文译文
+
 # 27. 计算机支持的协同工作（Computer Supported Cooperative Work）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

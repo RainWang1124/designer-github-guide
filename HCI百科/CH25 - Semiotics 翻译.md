@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch25) · 中文译文
+
 # 25. 符号学（Semiotics）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

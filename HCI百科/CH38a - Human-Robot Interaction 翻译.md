@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch38a) · 中文译文
+
 # 38. 人-机器人交互 (1)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

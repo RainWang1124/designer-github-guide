@@ -1,0 +1,11 @@
+{
+  "login": "ussiiii",
+  "author": "Jiang yutong",
+  "name": "唐朝江南地图",
+  "description": "拖动时间轴，在地图上探索唐代江南的历史事件、人物与地点。",
+  "github": "https://github.com/ussiiii/jiangnan-atlas",
+  "demo": "https://jiangnan-atlas.jyt060320.workers.dev/",
+  "images": [
+    "images/ussiiii-01.jpg"
+  ]
+}

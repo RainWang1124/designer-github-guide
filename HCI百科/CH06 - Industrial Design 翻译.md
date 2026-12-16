@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch06) · 中文译文
+
 # 6. 工业设计 (Industrial Design)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

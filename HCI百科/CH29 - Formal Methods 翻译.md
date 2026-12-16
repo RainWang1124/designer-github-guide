@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch29) · 中文译文
+
 # 29. 正式方法（Formal Methods）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

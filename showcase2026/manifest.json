@@ -18,7 +18,7 @@
     "name": "Juke",
     "description": "尝试一种自由的背景音乐体验：为居家、餐厅、酒吧生成随氛围变化的爵士乐，可融入环境系统，也可即时互动演奏。",
     "github": "https://github.com/ABE9-mix/jazzamb-v3",
-    "demo": "",
+    "demo": "https://abe9-mix.github.io/jazzamb-v3/",
     "images": [
       "images/ABE9-mix-01.jpg",
       "images/ABE9-mix-02.jpg",
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "login": "cqznd",
+    "author": "Gao yafang",
+    "name": "GameMate",
+    "description": "是一个让游戏玩家浏览彼此游戏履历、寻找节奏合拍队友、营造温和友好对局氛围的搭子社交平台。",
+    "github": "https://github.com/cqznd/zuih",
+    "demo": "https://cqznd.github.io/zuih/",
+    "images": [
+      "images/cqznd-03.png",
+      "images/cqznd-01.png",
+      "images/cqznd-02.png"
+    ]
+  },
+  {
     "login": "D10mIN",
     "author": "Mi chenwei",
     "name": "Vamos 西语冒险",
@@ -62,6 +75,19 @@
       "images/D10mIN-01.jpg",
       "images/D10mIN-02.jpg",
       "images/D10mIN-03.jpg"
+    ]
+  },
+  {
+    "login": "doggpigg",
+    "author": "Sun bingyi",
+    "name": "玄知XUANZHI·观己知心",
+    "description": "以东方智慧为引，探索内在的更多可能。",
+    "github": "https://github.com/doggpigg/esoterica",
+    "demo": "https://doggpigg.github.io/esoterica/",
+    "images": [
+      "images/doggpigg-01.jpg",
+      "images/doggpigg-02.jpg",
+      "images/doggpigg-03.jpg"
     ]
   },
   {
@@ -77,9 +103,21 @@
     ]
   },
   {
+    "login": "jul11a3",
+    "author": "Zhang shengyan",
+    "name": "彩胶工坊",
+    "description": "上传专辑封面，DIY 专属彩胶，并在虚拟唱片机上播放本地音乐。",
+    "github": "https://github.com/jul11a3/chroma-vinyl-studio",
+    "demo": "",
+    "images": [
+      "images/jul11a3-01.jpg",
+      "images/jul11a3-02.jpg"
+    ]
+  },
+  {
     "login": "kemeicheng3-jpg",
     "author": "Ke meicheng",
-    "name": "到期清单",
+    "name": "到期簿",
     "description": "集中记录证件、车险、订阅等事项的到期日，通过倒计时和日历查看哪些事要优先处理。",
     "github": "https://github.com/kemeicheng3-jpg/expiry-list",
     "demo": "https://kemeicheng3-jpg.github.io/expiry-list/dist/",
@@ -119,7 +157,7 @@
     "name": "知啾",
     "description": "看图识鸟挑战加图鉴收集，三分钟认识杭州常见的 119 种鸟类。",
     "github": "https://github.com/Maltodextrin27/zhijiu",
-    "demo": "https://zhijiu.pages.dev/",
+    "demo": "https://maltodextrin27-zhijiu.ms.show",
     "images": [
       "images/Maltodextrin27-01.png",
       "images/Maltodextrin27-02.png",
@@ -155,14 +193,25 @@
   {
     "login": "niana3584",
     "author": "Xiao yin",
-    "name": "铺算｜门店投资测算与招商演示系统",
-    "description": "面向连锁品牌与潜在加盟商，通过实时投资测算、经营情景对比和交互式报告，帮助双方评估开店成本与经营风险。",
-    "github": "https://github.com/niana3584/pusuan-demo",
-    "demo": "https://niana3584.github.io/pusuan-demo/",
+    "name": "智眸课程演示版",
+    "description": "以虚构数据演示安防设备选型、智能配单、报价核算和方案导出，呈现从需求整理到报价交付的交互流程。",
+    "github": "https://github.com/niana3584/hkws-coursework-clean",
+    "demo": "https://zhimou-coursework-demo-niana3584.yinx2669.chatgpt.site",
     "images": [
-      "images/niana3584-01.png",
-      "images/niana3584-02.png",
-      "images/niana3584-03.png"
+      "images/niana3584-01.png"
+    ]
+  },
+  {
+    "login": "peaccce",
+    "author": "Yang xinxin",
+    "name": "postcard-webapp",
+    "description": "借一帧风景作邮戳，把此刻轻轻寄往远方。",
+    "github": "https://github.com/peaccce/postcard-webapp",
+    "demo": "https://postcard-webapp.vercel.app",
+    "images": [
+      "images/peaccce-01.jpg",
+      "images/peaccce-02.jpg",
+      "images/peaccce-03.jpg"
     ]
   },
   {
@@ -184,10 +233,20 @@
     "name": "我的圣诞树",
     "description": "擦开窗霜，进入一间温暖的 3D 圣诞小屋，点击树、礼物和桌面，你可以装扮你的圣诞树，分享给你的朋友，让朋友在你的圣诞树上留下祝福。",
     "github": "https://github.com/toki37644/christmas-tree",
-    "demo": "",
+    "demo": "https://warm-night.christmas-room-noel-8842.pages.dev/?style=b",
     "images": [
-      "images/toki37644-01.jpg",
-      "images/toki37644-02.jpg"
+      "images/toki37644-01.png"
+    ]
+  },
+  {
+    "login": "ussiiii",
+    "author": "Jiang yutong",
+    "name": "唐朝江南地图",
+    "description": "拖动时间轴，在地图上探索唐代江南的历史事件、人物与地点。",
+    "github": "https://github.com/ussiiii/jiangnan-atlas",
+    "demo": "https://jiangnan-atlas.jyt060320.workers.dev/",
+    "images": [
+      "images/ussiiii-01.jpg"
     ]
   },
   {
@@ -227,10 +286,10 @@
   {
     "login": "woaichixiangcaiOvO",
     "author": "Wang haoxuan",
-    "name": "钱塘滨和花园小程序",
-    "description": "居民可以在微信里报修、查看社区通知和发起邻里互助，物业和维修人员也能在同一小程序里跟进处理进度。",
+    "name": "钱塘滨和花园 · 社区服务",
+    "description": "一个连接住户、物业和维修人员的社区服务 Web App，支持报修派单、维修确认、邻里互助和活动报名。",
     "github": "https://github.com/woaichixiangcaiOvO/binhe-garden-miniprogram",
-    "demo": "",
+    "demo": "https://ovobudaluhu-binhe-garden-web.ms.show/",
     "images": [
       "images/woaichixiangcaiOvO-01.jpg",
       "images/woaichixiangcaiOvO-02.jpg",
@@ -267,9 +326,9 @@
     "login": "zyb051024-ai",
     "author": "Zheng yibin",
     "name": "先摆为敬",
-    "description": "按实测尺寸试摆桌面和床边物件，提前看清放不放得下，再生成改造清单。",
+    "description": "量好桌面或床边的净空，在俯视图上拖动试摆，检查尺寸和开门冲突，再生成改造清单。",
     "github": "https://github.com/zyb051024-ai/xian-bai-wei-jing",
-    "demo": "https://xian-bai-wei-jing.netlify.app/",
+    "demo": "https://xian-bai-wei-jing.netlify.app/prototype/",
     "images": [
       "images/zyb051024-ai-01.jpg",
       "images/zyb051024-ai-02.jpg"

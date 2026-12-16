@@ -1,3 +1,5 @@
+> [English](en/README.md) · 中文
+
 # 设计师的 GitHub 指南
 
 > 一份由设计师写给设计师的 GitHub 入门与进阶指南。  
@@ -16,6 +18,9 @@
 - [设计师的工作流思考](docs/03-设计师工作流.md) — 为什么不能照搬工程师的做法
 - [零基础实战手册：Grok Build 与 AI 编程客户端](docs/04-Grok-Build与AI编程客户端实战.md) — 从打开项目到部署上线，不敲命令
 - [优质资源推荐](resources/优质仓库推荐.md) — 图标、字体、设计系统、工具
+- [动态网页设计资源](resources/动态网页设计资源.md) — 滚动叙事、动效组件、网页 3D；按用途拆开的一份短名单
+- [设计系统调研](docs/05-设计系统调研.md) — 怎么读一套设计系统,以及一份可直接套用的报告结构
+- [Figma 设计系统入门课程](docs/06-Figma设计系统入门课程.md) — 官方课大纲：原则、基础、在 Figma 里建库、文档和令牌
 - [学习笔记](notes/) — 持续更新的实战记录
 - [HCI 百科（中文翻译）](HCI百科/) — 人机交互百科全书第二版，49 章节中文译文
 - [2026 班级项目展示墙](https://pemiamos.github.io/designer-github-guide/showcase2026/) — 本班作品。提交方式见 [学生指南](showcase2026/学生指南_如何提交项目到展示墙.md)，搭建与审核见 [教师指南](showcase2026/教师指南_项目展示墙搭建教程.md)
@@ -24,7 +29,7 @@
 
 收录自 [The Encyclopedia of Human-Computer Interaction, 2nd Ed.](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed)，共 49 个章节的中文翻译，涵盖交互设计、用户体验、研究方法、理论框架等核心领域。
 
-→ [查看完整目录](HCI百科/📚%20HCI百科%20-%20目录索引.md)
+→ [查看完整目录](HCI百科/README.md)
 
 ## 为什么要做这件事
 
@@ -52,4 +57,4 @@
 
 ---
 
-*最后更新:2026-12-04 · 持续维护中*
+*最后更新:2026-12-15 · 持续维护中*

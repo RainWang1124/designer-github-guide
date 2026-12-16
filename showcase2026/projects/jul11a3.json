@@ -1,0 +1,12 @@
+{
+  "login": "jul11a3",
+  "author": "Zhang shengyan",
+  "name": "彩胶工坊",
+  "description": "上传专辑封面，DIY 专属彩胶，并在虚拟唱片机上播放本地音乐。",
+  "github": "https://github.com/jul11a3/chroma-vinyl-studio",
+  "demo": "",
+  "images": [
+    "images/jul11a3-01.jpg",
+    "images/jul11a3-02.jpg"
+  ]
+}

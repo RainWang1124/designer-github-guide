@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch52) · 中文译文
+
 # 52. 半结构化定性研究（Semi-structured qualitative studies）
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

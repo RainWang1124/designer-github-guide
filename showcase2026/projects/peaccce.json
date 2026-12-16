@@ -1,0 +1,13 @@
+{
+  "login": "peaccce",
+  "author": "Yang xinxin",
+  "name": "postcard-webapp",
+  "description": "借一帧风景作邮戳，把此刻轻轻寄往远方。",
+  "github": "https://github.com/peaccce/postcard-webapp",
+  "demo": "https://postcard-webapp.vercel.app",
+  "images": [
+    "images/peaccce-01.jpg",
+    "images/peaccce-02.jpg",
+    "images/peaccce-03.jpg"
+  ]
+}

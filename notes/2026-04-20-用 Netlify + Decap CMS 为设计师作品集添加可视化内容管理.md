@@ -1,3 +1,5 @@
+> [English](../en/notes/2026-04-20-netlify-and-decap-cms.md) · 中文
+
 # 用 Netlify + Decap CMS 为设计师作品集添加可视化内容管理
 
 > 本教程面向已经完成基础 Astro 作品集搭建的设计师。完成后，你可以在浏览器里用表单界面直接编辑项目内容、上传图片，不再需要打开 VS Code 或写任何代码。

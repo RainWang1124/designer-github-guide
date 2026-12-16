@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch24a) · 中文译文
+
 # 24. 社会技术系统设计 (1) (Socio-Technical System Design)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

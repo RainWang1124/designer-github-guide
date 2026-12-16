@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch04) · 中文译文
+
 # 4. 社会计算 (Social Computing)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.

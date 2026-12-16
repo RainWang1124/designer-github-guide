@@ -1,3 +1,5 @@
+> [English](../en/hci/README.md#ch18) · 中文译文
+
 # 18. 开放用户创新 (Open User Innovation)
 
 **来源**：The Encyclopedia of Human-Computer Interaction, 2nd Ed.
